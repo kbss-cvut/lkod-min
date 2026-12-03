@@ -10,7 +10,7 @@
     "cs": "Mapování pojmů ontologie bezpečnostních indikátorů na pojmy ontologie STAMP (Systems-Theoretic Accident Model and Processes), na níž stojí metoda STPA. Datová sada zařazuje pojmy jako inspekce, zjištěná závada, nápravné opatření nebo zaměstnanec pod odpovídající pojmy modelu STAMP, tedy pod zpětnou vazbu, řídicí akci, typ řídicí události a komponentu řídicí struktury. Mapování umožňuje vyhodnocovat provozní data společně s bezpečnostní analýzou provedenou metodou STPA. Vzniklo v projektu Systémový přístup k měření výkonnosti v bezpečnosti leteckých organizací (CL01000136, program DOPRAVA 2030, TA ČR) ve spolupráci s odborníky na bezpečnost Letiště Praha, a.s.",
     "en": "The mapping of the notions of the safety indicator ontology onto the notions of the STAMP (Systems-Theoretic Accident Model and Processes) ontology that the STPA method rests on. The dataset places notions such as an inspection, a discrepancy, a corrective action or an employee under the corresponding notions of the STAMP model, that is, under feedback, a control action, a control event type and a control structure component. The mapping makes it possible to evaluate operational data together with a safety analysis carried out with the STPA method. It was produced in the project Total system approach to safety performance measurement in aviation organizations (CL01000136, DOPRAVA 2030 programme, Technology Agency of the Czech Republic) in cooperation with the safety experts of Letiště Praha, a.s. (Prague Airport)."
   },
-  "poskytovatel": "https://ror.org/03kqpb082",
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/68407700",
   "prvek_rúian": [
     "https://linked.cuzk.cz/resource/ruian/stat/1"
   ],

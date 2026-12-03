@@ -36,14 +36,14 @@
   "téma": [
     "http://publications.europa.eu/resource/authority/data-theme/TRAN"
   ],
-  "poskytovatel": "https://ror.org/03kqpb082",
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/68407700",
   "distribuce": [
     {
       "typ": "Distribuce",
-      "iri": "https://raw.githubusercontent.com/kbss-cvut/lkod-min/refs/heads/main/datové-sady/interní-uživatelské-ověření-aplikace.jsonld/distribuce/4",
+      "iri": "https://raw.githubusercontent.com/kbss-cvut/lkod-min/refs/heads/main/datové-sady/interní-uživatelské-ověření-aplikace.jsonld/distribuce/0",
       "název": {
-        "cs": "Uživatelské ověření aplikace - ZIP",
-        "en": "User evaluation of application - ZIP"
+        "cs": "Testovací scénář (anonymizovaný) - PDF",
+        "en": "Test scenario (anonymised) - PDF"
       },
       "podmínky_užití": {
         "typ": "Specifikace podmínek užití",
@@ -55,12 +55,54 @@
         "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
         "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
       },
-      "soubor_ke_stažení": "https://zenodo.org/api/records/21703065/files-archive",
-      "přístupové_url": "https://zenodo.org/api/records/21703065/files-archive",
+      "soubor_ke_stažení": "https://zenodo.org/api/records/21703065/files/01_testovaci_scenar_anonymizovany.pdf/content",
+      "přístupové_url": "https://zenodo.org/api/records/21703065/files/01_testovaci_scenar_anonymizovany.pdf/content",
       "typ_média": "http://www.iana.org/assignments/media-types/application/pdf",
-      "formát": "http://publications.europa.eu/resource/authority/file-type/ZIP",
-      "typ_média_balíčku": "http://www.iana.org/assignments/media-types/application/zip",
-      "typ_média_komprese": "http://www.iana.org/assignments/media-types/application/zip"
+      "formát": "http://publications.europa.eu/resource/authority/file-type/PDF"
+    },
+    {
+      "typ": "Distribuce",
+      "iri": "https://raw.githubusercontent.com/kbss-cvut/lkod-min/refs/heads/main/datové-sady/interní-uživatelské-ověření-aplikace.jsonld/distribuce/1",
+      "název": {
+        "cs": "Souhrnná zpráva z interního uživatelského ověření - PDF",
+        "en": "Summary report of the internal user evaluation - PDF"
+      },
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://creativecommons.org/licenses/by/4.0/",
+        "autor": {
+          "cs": "Ivo Malý, Ladislav Čmolík, Václav Pavlovec"
+        },
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
+      },
+      "soubor_ke_stažení": "https://zenodo.org/api/records/21703065/files/02_souhrnna_zprava_interni_uzivatelske_overeni.pdf/content",
+      "přístupové_url": "https://zenodo.org/api/records/21703065/files/02_souhrnna_zprava_interni_uzivatelske_overeni.pdf/content",
+      "typ_média": "http://www.iana.org/assignments/media-types/application/pdf",
+      "formát": "http://publications.europa.eu/resource/authority/file-type/PDF"
+    },
+    {
+      "typ": "Distribuce",
+      "iri": "https://raw.githubusercontent.com/kbss-cvut/lkod-min/refs/heads/main/datové-sady/interní-uživatelské-ověření-aplikace.jsonld/distribuce/2",
+      "název": {
+        "cs": "Datový záznam a dostupnost dat - PDF",
+        "en": "Data record and data availability - PDF"
+      },
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://creativecommons.org/licenses/by/4.0/",
+        "autor": {
+          "cs": "Ivo Malý, Ladislav Čmolík, Václav Pavlovec"
+        },
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
+      },
+      "soubor_ke_stažení": "https://zenodo.org/api/records/21703065/files/03_datovy_zaznam_a_dostupnost_dat.pdf/content",
+      "přístupové_url": "https://zenodo.org/api/records/21703065/files/03_datovy_zaznam_a_dostupnost_dat.pdf/content",
+      "typ_média": "http://www.iana.org/assignments/media-types/application/pdf",
+      "formát": "http://publications.europa.eu/resource/authority/file-type/PDF"
     }
   ]
 }

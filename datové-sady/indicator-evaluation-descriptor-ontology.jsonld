@@ -10,7 +10,7 @@
     "cs": "Hlavička ontologie evaluačních deskriptorů indikátorů, tedy popisů toho, jak se hodnota jednotlivých bezpečnostních indikátorů počítá ze zdrojových dat. Soubor obsahuje pouze deklaraci ontologie, do níž patří deskriptory publikované v samostatných datových sadách; slouží k tomu, aby na ni bylo možné odkazovat a importovat ji. Ontologie vznikla v projektu Systémový přístup k měření výkonnosti v bezpečnosti leteckých organizací (CL01000136, program DOPRAVA 2030, TA ČR) ve spolupráci s odborníky na bezpečnost Letiště Praha, a.s.",
     "en": "The ontology header of the indicator evaluation descriptors, that is, of the descriptions of how the value of an individual safety indicator is computed from the source data. The file holds the ontology declaration alone; the descriptors belonging to it are published as separate datasets. Its purpose is to give the ontology an identity that can be referenced and imported. The ontology was produced in the project Total system approach to safety performance measurement in aviation organizations (CL01000136, DOPRAVA 2030 programme, Technology Agency of the Czech Republic) in cooperation with the safety experts of Letiště Praha, a.s. (Prague Airport)."
   },
-  "poskytovatel": "https://ror.org/03kqpb082",
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/68407700",
   "prvek_rúian": [
     "https://linked.cuzk.cz/resource/ruian/stat/1"
   ],

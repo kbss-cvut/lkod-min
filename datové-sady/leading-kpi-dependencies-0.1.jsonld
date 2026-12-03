@@ -10,7 +10,7 @@
     "cs": "Závislosti mezi předstihovými (leading) bezpečnostními indikátory definovanými v datové sadě leading-kpis-0.1. Datová sada zaznamenává, který indikátor předchází kterému, tedy u kterých dvojic indikátorů se očekává, že zhoršení prvního z nich se později projeví ve druhém. Vazby jsou uvedeny v obou směrech. Slouží k tomu, aby bylo možné dohledat příčinu zhoršení sledovaného indikátoru mezi indikátory, které mu předcházejí. Datová sada vznikla v projektu Systémový přístup k měření výkonnosti v bezpečnosti leteckých organizací (CL01000136, program DOPRAVA 2030, TA ČR) ve spolupráci s odborníky na bezpečnost Letiště Praha, a.s. a je návrhem vzniklým v projektu, nikoli popisem vazeb zavedených v provozu letiště.",
     "en": "The dependencies between the leading safety indicators defined in the leading-kpis-0.1 dataset. The dataset records which indicator leads to which, that is, for which pairs of indicators a deterioration of the first one is expected to show up later in the second. The links are stated in both directions. They make it possible to trace the cause of a deteriorating indicator among the indicators that lead to it. The dataset was produced in the project Total system approach to safety performance measurement in aviation organizations (CL01000136, DOPRAVA 2030 programme, Technology Agency of the Czech Republic) in cooperation with the safety experts of Letiště Praha, a.s. (Prague Airport) and is a proposal produced by the project, not a record of links adopted in airport operations."
   },
-  "poskytovatel": "https://ror.org/03kqpb082",
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/68407700",
   "prvek_rúian": [
     "https://linked.cuzk.cz/resource/ruian/stat/1"
   ],

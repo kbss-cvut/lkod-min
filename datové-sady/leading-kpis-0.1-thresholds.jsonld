@@ -10,7 +10,7 @@
     "cs": "Návrh mezních hodnot (měsíční a relativní zelené a červené meze) předstihových (leading) indikátorů definovaných v datové sadě leading-kpis-0.1. Mez odděluje hodnoty považované za žádoucí, sledované a nepřijatelné a v dashboardu určuje barevné rozlišení indikátoru. Hodnoty vznikly jako návrh v projektu Systémový přístup k měření výkonnosti v bezpečnosti leteckých organizací (CL01000136, program DOPRAVA 2030, TA ČR) ve spolupráci s odborníky na bezpečnost Letiště Praha, a.s. Nejde o mezní hodnoty používané v provozu letiště: nebyly letištěm schváleny ani zavedeny, nepopisují výkonnost v bezpečnosti žádného letiště a nesmějí být použity k jejímu hodnocení.",
     "en": "A proposal of the thresholds (the monthly and the relative greenline and redline) of the leading indicators defined in the leading-kpis-0.1 dataset. A threshold separates the values regarded as desirable, as worth watching and as unacceptable, and drives the colour coding of the indicator in the dashboard. The values were produced as a proposal in the project Total system approach to safety performance measurement in aviation organizations (CL01000136, DOPRAVA 2030 programme, Technology Agency of the Czech Republic) in cooperation with the safety experts of Letiště Praha, a.s. (Prague Airport). They are not thresholds used in airport operations: they were neither approved nor adopted by the airport, they do not describe the safety performance of any airport, and they must not be used to assess it."
   },
-  "poskytovatel": "https://ror.org/03kqpb082",
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/68407700",
   "prvek_rúian": [
     "https://linked.cuzk.cz/resource/ruian/stat/1"
   ],

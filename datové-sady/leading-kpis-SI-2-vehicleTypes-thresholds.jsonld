@@ -10,7 +10,7 @@
     "cs": "Návrh mezních hodnot (měsíční a relativní zelené a červené meze) dílčích indikátorů SI-2 pro jednotlivé typy prostředků pozemní obsluhy, které jsou definovány v datové sadě leading-kpis-SI-2-vehicleTypes. Hodnoty vznikly jako návrh v projektu Systémový přístup k měření výkonnosti v bezpečnosti leteckých organizací (CL01000136, program DOPRAVA 2030, TA ČR) ve spolupráci s odborníky na bezpečnost Letiště Praha, a.s. a jsou pro všechny typy vozidel shodné, protože se dosud nerozlišovaly. Nejde o mezní hodnoty používané v provozu letiště: nebyly letištěm schváleny ani zavedeny, nepopisují výkonnost v bezpečnosti žádného letiště a nesmějí být použity k jejímu hodnocení.",
     "en": "A proposal of the thresholds (the monthly and the relative greenline and redline) of the per-vehicle-type detailed indicators of SI-2 defined in the leading-kpis-SI-2-vehicleTypes dataset. The values were produced as a proposal in the project Total system approach to safety performance measurement in aviation organizations (CL01000136, DOPRAVA 2030 programme, Technology Agency of the Czech Republic) in cooperation with the safety experts of Letiště Praha, a.s. (Prague Airport) and are the same for every vehicle type, as no distinction has been drawn between them so far. They are not thresholds used in airport operations: they were neither approved nor adopted by the airport, they do not describe the safety performance of any airport, and they must not be used to assess it."
   },
-  "poskytovatel": "https://ror.org/03kqpb082",
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/68407700",
   "prvek_rúian": [
     "https://linked.cuzk.cz/resource/ruian/stat/1"
   ],

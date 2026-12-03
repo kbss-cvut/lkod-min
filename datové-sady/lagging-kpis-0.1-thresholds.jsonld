@@ -10,7 +10,7 @@
     "cs": "UPOZORNĚNÍ: hodnoty v této datové sadě jsou smyšlené. Datová sada obsahuje mezní hodnoty (měsíční a relativní zelenou a červenou mez) zpožděných (lagging) indikátorů definovaných v datové sadě lagging-kpis-0.1. Čísla byla pro veřejnou distribuci vymyšlena pouze proto, aby měly ukázkové dashboardy co zobrazit. Nejde o mezní hodnoty používané v provozu letiště ani o návrh mezních hodnot; nejsou odvozena z žádné bezpečnostní analýzy, nepopisují výkonnost v bezpečnosti žádného letiště a nesmějí být použita k jejímu hodnocení.",
     "en": "WARNING: the values in this dataset are made up. The dataset holds the thresholds (the monthly and the relative greenline and redline) of the lagging indicators defined in the lagging-kpis-0.1 dataset. The numbers were invented for the public distribution for the sole purpose of giving the demonstration dashboards something to render. They are neither thresholds used in airport operations nor a proposal of thresholds; they are not derived from any safety analysis, they do not describe the safety performance of any airport, and they must not be used to assess it."
   },
-  "poskytovatel": "https://ror.org/03kqpb082",
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/68407700",
   "prvek_rúian": [
     "https://linked.cuzk.cz/resource/ruian/stat/1"
   ],

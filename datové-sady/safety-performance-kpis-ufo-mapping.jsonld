@@ -10,7 +10,7 @@
     "cs": "Mapování pojmů ontologie bezpečnostních indikátorů na základní ontologii UFO (Unified Foundational Ontology). Datová sada zařazuje pojmy jako inspekce, kontrolovaná podmínka, nápravné opatření, oprava, zjištěná závada, zaměstnanec nebo priorita pod odpovídající obecné kategorie UFO, tedy pod akci, situaci, událost, typ události, fázi, agenta a vlastnost. Mapování zpřesňuje význam použitých pojmů a usnadňuje propojení s dalšími ontologiemi. Vzniklo v projektu Systémový přístup k měření výkonnosti v bezpečnosti leteckých organizací (CL01000136, program DOPRAVA 2030, TA ČR) ve spolupráci s odborníky na bezpečnost Letiště Praha, a.s.",
     "en": "The mapping of the notions of the safety indicator ontology onto the UFO (Unified Foundational Ontology). The dataset places notions such as an inspection, an inspected condition, a corrective action, a repair, a discrepancy, an employee or a priority under the corresponding general categories of UFO, that is, under an action, a situation, an event, an event type, a phase, an agent and a trope. The mapping makes the meaning of the notions used more precise and eases the connection to further ontologies. It was produced in the project Total system approach to safety performance measurement in aviation organizations (CL01000136, DOPRAVA 2030 programme, Technology Agency of the Czech Republic) in cooperation with the safety experts of Letiště Praha, a.s. (Prague Airport)."
   },
-  "poskytovatel": "https://ror.org/03kqpb082",
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/68407700",
   "prvek_rúian": [
     "https://linked.cuzk.cz/resource/ruian/stat/1"
   ],
