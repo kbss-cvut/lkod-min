@@ -46,10 +46,6 @@
     "http://publications.europa.eu/resource/authority/data-theme/TRAN"
   ],
   "koncept_euroVoc": [],
-  "časové_pokrytí": {
-    "typ": "Časový interval",
-    "začátek": "2026-06-30"
-  },
   "distribuce": [
     {
       "iri": "https://raw.githubusercontent.com/kbss-cvut/lkod-min/refs/heads/main/datové-sady/safety-performance.jsonld/distribuce/0",
